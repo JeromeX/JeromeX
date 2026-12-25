@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210">
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#10121b"/>
+<stop offset="1" stop-color="#202033"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="458" height="208" rx="14" fill="url(#bg)" stroke="#f59e0b" stroke-opacity=".5"/>
+<rect x="1" y="22" width="4" height="166" rx="2" fill="#f59e0b"/>
+<g transform="translate(24 20) scale(.65)" stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 50V10 M8 50H54 M17 42V31 M29 42V20 M41 42V12"/>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="75" y="43" font-size="11" fill="#f59e0b" letter-spacing="1">MEDIA &amp; ANALYTICS</text>
+<text x="24" y="78" font-size="19" font-weight="bold" fill="#f8fafc">Piwigo Export Tool</text>
+<text x="24" y="103" font-size="12" fill="#cbd5e1">PowerShell utility for exporting Piwigo albums</text><text x="24" y="120" font-size="12" fill="#cbd5e1">and images via SSH with incremental backups.</text>
+<path d="M24 159H436" stroke="#ffffff" stroke-opacity=".12"/>
+<text x="24" y="184" font-size="12" fill="#f59e0b">Project</text>
+<text x="436" y="184" text-anchor="end" font-size="12" fill="#94a3b8">— downloads · 1 stars</text>
+</g>
+</svg>

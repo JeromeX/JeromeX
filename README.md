@@ -2,64 +2,15 @@
 
 <img src="assets/banner.svg" width="100%" alt="JeromeX Software Development"/>
 
-### Independent Software Development · Germany
+### Independent Software Developer
 
-[![Website](https://img.shields.io/badge/Website-111827?style=for-the-badge)](https://meerheimatliebe.de)
-[![DockerHub](https://img.shields.io/badge/DockerHub-111827?style=for-the-badge&logo=docker)](https://hub.docker.com/u/meerheimatliebe)
-[![GitHub](https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github)](https://github.com/JeromeX?tab=repositories)
+**Malte Speck · Germany**
 
-**Network Engineering · Cybersecurity · System Administration · Self-Hosted Software**
+Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
+
+[Website](https://meerheimatliebe.de) · [DockerHub](https://hub.docker.com/u/meerheimatliebe) · [All repositories](https://github.com/JeromeX?tab=repositories)
 
 </div>
-
----
-
-## Featured Products
-
-
-### [BlackIce-NetScope](https://github.com/JeromeX/BlackIce-NetScope)
-
-Self-hosted network discovery, topology, monitoring and management | Docker | Closed Source
-
-![Release](https://img.shields.io/github/v/release/JeromeX/BlackIce-NetScope?style=flat-square&color=ec4899)
-![Downloads](https://img.shields.io/github/downloads/JeromeX/BlackIce-NetScope/total?style=flat-square&color=0891b2)
-![Stars](https://img.shields.io/github/stars/JeromeX/BlackIce-NetScope?style=flat-square)
-
-[Project](https://github.com/JeromeX/BlackIce-NetScope) · [Downloads](https://github.com/JeromeX/BlackIce-NetScope/releases)
-
-
-### [BlackIce-Sonora](https://github.com/JeromeX/BlackIce-Sonora)
-
-Self-hosted music streaming server | AMD64 & ARM64 | Universal License
-
-![Release](https://img.shields.io/github/v/release/JeromeX/BlackIce-Sonora?style=flat-square&color=ec4899)
-![Downloads](https://img.shields.io/github/downloads/JeromeX/BlackIce-Sonora/total?style=flat-square&color=0891b2)
-![Stars](https://img.shields.io/github/stars/JeromeX/BlackIce-Sonora?style=flat-square)
-
-[Project](https://github.com/JeromeX/BlackIce-Sonora) · [Downloads](https://github.com/JeromeX/BlackIce-Sonora/releases)
-
-
-### [Ironveil-X](https://github.com/JeromeX/Ironveil-X)
-
-Advanced drive encryption, authentication and encrypted file management for Windows.
-
-![Release](https://img.shields.io/github/v/release/JeromeX/Ironveil-X?style=flat-square&color=ec4899)
-![Downloads](https://img.shields.io/github/downloads/JeromeX/Ironveil-X/total?style=flat-square&color=0891b2)
-![Stars](https://img.shields.io/github/stars/JeromeX/Ironveil-X?style=flat-square)
-
-[Project](https://github.com/JeromeX/Ironveil-X) · [Downloads](https://github.com/JeromeX/Ironveil-X/releases)
-
-
-### [BlackIce-Cleaner-Pro](https://github.com/JeromeX/BlackIce-Cleaner-Pro)
-
-Windows cleanup and uninstallation utility with DeepScan, registry backup and leftover removal | Closed Source | DE/EN
-
-![Release](https://img.shields.io/github/v/release/JeromeX/BlackIce-Cleaner-Pro?style=flat-square&color=ec4899)
-![Downloads](https://img.shields.io/github/downloads/JeromeX/BlackIce-Cleaner-Pro/total?style=flat-square&color=0891b2)
-![Stars](https://img.shields.io/github/stars/JeromeX/BlackIce-Cleaner-Pro?style=flat-square)
-
-[Project](https://github.com/JeromeX/BlackIce-Cleaner-Pro) · [Downloads](https://github.com/JeromeX/BlackIce-Cleaner-Pro/releases)
-
 
 ---
 
@@ -68,79 +19,84 @@ Windows cleanup and uninstallation utility with DeepScan, registry backup and le
 
 ### Network & Infrastructure
 
-- **[AdGuard-Home-Manager](https://github.com/JeromeX/AdGuard-Home-Manager)** — Windows desktop manager for AdGuard Home, DNS filtering, query logs and API-based administration.
-- **[BlackIce-NetScope](https://github.com/JeromeX/BlackIce-NetScope)** — Self-hosted network discovery, topology, monitoring and management | Docker | Closed Source
-- **[BlackIce-Router-Viewer-Editor](https://github.com/JeromeX/BlackIce-Router-Viewer-Editor)** — blackice,fritzbox,avm,router,networking,backup,configuration,pdf,network-management
-- **[Cyberpunk-ControlRoom](https://github.com/JeromeX/Cyberpunk-ControlRoom)** — Cyberpunk-inspired self-hosted network monitoring and system management dashboard.
-- **[IPv4-Network-Calulator](https://github.com/JeromeX/IPv4-Network-Calulator)** — IPv4 subnet calculator for CIDR, network addresses, broadcast addresses and host ranges.
-- **[VHostManager](https://github.com/JeromeX/VHostManager)** — Web-based virtual host management, firewall monitoring, security events, backups and automated maintenance.
-- **[WakeOps-Enterprise](https://github.com/JeromeX/WakeOps-Enterprise)** — WakeOps Enterprise
-
-### Security & Privacy
-
-- **[BLACKICE-deltA-Secure-Windows-Firewall](https://github.com/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall)** — BlackIce Delta | Windows firewall management, network visibility and application access control.
-- **[Ironveil-X](https://github.com/JeromeX/Ironveil-X)** — Advanced drive encryption, authentication and encrypted file management for Windows.
-- **[JX-s-Product-Key-Reader](https://github.com/JeromeX/JX-s-Product-Key-Reader)** — Windows product key recovery utility for locally stored license information.
-- **[Password-Generator](https://github.com/JeromeX/Password-Generator)** — Secure password generation utility with automatic clipboard expiration.
-
-### Windows & System Utilities
-
-- **[BlackIce-Cleaner-Pro](https://github.com/JeromeX/BlackIce-Cleaner-Pro)** — Windows cleanup and uninstallation utility with DeepScan, registry backup and leftover removal | Closed Source | DE/EN
-- **[BlackIceCore](https://github.com/JeromeX/BlackIceCore)** — Disk and partition management, bootable media creation and BIC image backup.
-- **[DiagramBridge](https://github.com/JeromeX/DiagramBridge)** — Draw.io to Microsoft Visio VSDX and PDF converter for Windows | DE/EN
-- **[HDD-TOOL-Cyberpunk-Docker](https://github.com/JeromeX/HDD-TOOL-Cyberpunk-Docker)** — Containerized storage diagnostics and low-level disk management toolkit with a cyberpunk web interface.
-- **[JXs-DeviceManager](https://github.com/JeromeX/JXs-DeviceManager)** — Device Manager Ultimate
-- **[Win11-Control-Center-Pro](https://github.com/JeromeX/Win11-Control-Center-Pro)** — Windows 11 management suite for privacy, applications, system tweaks, cleanup and configuration recovery.
-
-### Backup & Recovery
-
-- **[Link-Synch-Gui-Tool](https://github.com/JeromeX/Link-Synch-Gui-Tool)** — Graphical folder synchronization and symbolic and hard link management utility.
-- **[Microsoft-Edge-Backup-Restore-Manager](https://github.com/JeromeX/Microsoft-Edge-Backup-Restore-Manager)** — Microsoft Edge browser profile backup and recovery utility.
-- **[MySQL-Dump-Backup-Restore-Center](https://github.com/JeromeX/MySQL-Dump-Backup-Restore-Center)** — Graphical MySQL database backup and recovery utility.
-- **[Office-Backup-Recovery](https://github.com/JeromeX/Office-Backup-Recovery)** — Microsoft Office and Outlook backup and recovery utility for profiles, PST files and migration.
-- **[Outlook-PST-OST-Browser-Editor](https://github.com/JeromeX/Outlook-PST-OST-Browser-Editor)** — Microsoft Outlook PST and OST file browser, editor and forensic analysis utility.
-- **[PIWIGO-DIRECT-RE-STORE-TOOL](https://github.com/JeromeX/PIWIGO-DIRECT-RE-STORE-TOOL)** — Windows utility for restoring Piwigo gallery images from local backups via SCP.
-- **[Rclone-Pro-Dashboard-OneDrive-Edition](https://github.com/JeromeX/Rclone-Pro-Dashboard-OneDrive-Edition)** — Web dashboard for managing and monitoring OneDrive backups with rclone.
-
-### Media & Analytics
-
-- **[AppleHealthSleepStudio](https://github.com/JeromeX/AppleHealthSleepStudio)** — Local Windows analytics studio for Apple Watch sleep, health and activity data.
-- **[BlackIce-Sonora](https://github.com/JeromeX/BlackIce-Sonora)** — Self-hosted music streaming server | AMD64 & ARM64 | Universal License
-- **[Piwigo-Export-Tool](https://github.com/JeromeX/Piwigo-Export-Tool)** — PowerShell utility for exporting Piwigo albums and images via SSH with incremental backups.
-- **[Piwigo-Pro-Dashboard-Photo-Gallery-Edition](https://github.com/JeromeX/Piwigo-Pro-Dashboard-Photo-Gallery-Edition)** — Self-hosted Piwigo administration dashboard for Docker management, backups and performance monitoring.
-- **[Renpho-Analytics-Dashboard](https://github.com/JeromeX/Renpho-Analytics-Dashboard)** — Renpho Analytics Dashboard
-
----
-
-## Technologies
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell,linux,ubuntu,debian,docker,git,github,mysql,sqlite&perline=7" alt="Technology stack"/>
+<a href="https://github.com/JeromeX/AdGuard-Home-Manager"><img src="assets/cards/AdGuard-Home-Manager.svg" width="49%" alt="AdGuard-Home-Manager"/></a>
+<a href="https://github.com/JeromeX/BlackIce-NetScope"><img src="assets/cards/BlackIce-NetScope.svg" width="49%" alt="BlackIce-NetScope"/></a>
+<a href="https://github.com/JeromeX/BlackIce-Router-Viewer-Editor"><img src="assets/cards/BlackIce-Router-Viewer-Editor.svg" width="49%" alt="BlackIce-Router-Viewer-Editor"/></a>
+<a href="https://github.com/JeromeX/Cyberpunk-ControlRoom"><img src="assets/cards/Cyberpunk-ControlRoom.svg" width="49%" alt="Cyberpunk-ControlRoom"/></a>
+<a href="https://github.com/JeromeX/IPv4-Network-Calulator"><img src="assets/cards/IPv4-Network-Calulator.svg" width="49%" alt="IPv4-Network-Calulator"/></a>
+<a href="https://github.com/JeromeX/VHostManager"><img src="assets/cards/VHostManager.svg" width="49%" alt="VHostManager"/></a>
+<a href="https://github.com/JeromeX/WakeOps-Enterprise"><img src="assets/cards/WakeOps-Enterprise.svg" width="49%" alt="WakeOps-Enterprise"/></a>
 
 </div>
 
-## Development Principles
 
-- Security and privacy
-- Local and self-hosted solutions
-- Practical software engineering
-- Clear interfaces and reliable operation
+### Security & Privacy
 
-## About / Über mich
+<div align="center">
 
-Independent software development focused on networking, security,
-system administration and self-hosted applications.
+<a href="https://github.com/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall"><img src="assets/cards/BLACKICE-deltA-Secure-Windows-Firewall.svg" width="49%" alt="BLACKICE-deltA-Secure-Windows-Firewall"/></a>
+<a href="https://github.com/JeromeX/Ironveil-X"><img src="assets/cards/Ironveil-X.svg" width="49%" alt="Ironveil-X"/></a>
+<a href="https://github.com/JeromeX/JX-s-Product-Key-Reader"><img src="assets/cards/JX-s-Product-Key-Reader.svg" width="49%" alt="JX-s-Product-Key-Reader"/></a>
+<a href="https://github.com/JeromeX/Password-Generator"><img src="assets/cards/Password-Generator.svg" width="49%" alt="Password-Generator"/></a>
 
-Unabhängige Softwareentwicklung mit Schwerpunkt auf Netzwerken,
-IT-Sicherheit, Systemverwaltung und selbst betriebenen Anwendungen.
+</div>
+
+
+### System Utilities
+
+<div align="center">
+
+<a href="https://github.com/JeromeX/BlackIce-Cleaner-Pro"><img src="assets/cards/BlackIce-Cleaner-Pro.svg" width="49%" alt="BlackIce-Cleaner-Pro"/></a>
+<a href="https://github.com/JeromeX/BlackIceCore"><img src="assets/cards/BlackIceCore.svg" width="49%" alt="BlackIceCore"/></a>
+<a href="https://github.com/JeromeX/DiagramBridge"><img src="assets/cards/DiagramBridge.svg" width="49%" alt="DiagramBridge"/></a>
+<a href="https://github.com/JeromeX/HDD-TOOL-Cyberpunk-Docker"><img src="assets/cards/HDD-TOOL-Cyberpunk-Docker.svg" width="49%" alt="HDD-TOOL-Cyberpunk-Docker"/></a>
+<a href="https://github.com/JeromeX/JXs-DeviceManager"><img src="assets/cards/JXs-DeviceManager.svg" width="49%" alt="JXs-DeviceManager"/></a>
+<a href="https://github.com/JeromeX/Win11-Control-Center-Pro"><img src="assets/cards/Win11-Control-Center-Pro.svg" width="49%" alt="Win11-Control-Center-Pro"/></a>
+
+</div>
+
+
+### Backup & Recovery
+
+<div align="center">
+
+<a href="https://github.com/JeromeX/Link-Synch-Gui-Tool"><img src="assets/cards/Link-Synch-Gui-Tool.svg" width="49%" alt="Link-Synch-Gui-Tool"/></a>
+<a href="https://github.com/JeromeX/Microsoft-Edge-Backup-Restore-Manager"><img src="assets/cards/Microsoft-Edge-Backup-Restore-Manager.svg" width="49%" alt="Microsoft-Edge-Backup-Restore-Manager"/></a>
+<a href="https://github.com/JeromeX/MySQL-Dump-Backup-Restore-Center"><img src="assets/cards/MySQL-Dump-Backup-Restore-Center.svg" width="49%" alt="MySQL-Dump-Backup-Restore-Center"/></a>
+<a href="https://github.com/JeromeX/Office-Backup-Recovery"><img src="assets/cards/Office-Backup-Recovery.svg" width="49%" alt="Office-Backup-Recovery"/></a>
+<a href="https://github.com/JeromeX/Outlook-PST-OST-Browser-Editor"><img src="assets/cards/Outlook-PST-OST-Browser-Editor.svg" width="49%" alt="Outlook-PST-OST-Browser-Editor"/></a>
+<a href="https://github.com/JeromeX/PIWIGO-DIRECT-RE-STORE-TOOL"><img src="assets/cards/PIWIGO-DIRECT-RE-STORE-TOOL.svg" width="49%" alt="PIWIGO-DIRECT-RE-STORE-TOOL"/></a>
+<a href="https://github.com/JeromeX/Rclone-Pro-Dashboard-OneDrive-Edition"><img src="assets/cards/Rclone-Pro-Dashboard-OneDrive-Edition.svg" width="49%" alt="Rclone-Pro-Dashboard-OneDrive-Edition"/></a>
+
+</div>
+
+
+### Media & Analytics
+
+<div align="center">
+
+<a href="https://github.com/JeromeX/AppleHealthSleepStudio"><img src="assets/cards/AppleHealthSleepStudio.svg" width="49%" alt="AppleHealthSleepStudio"/></a>
+<a href="https://github.com/JeromeX/BlackIce-Sonora"><img src="assets/cards/BlackIce-Sonora.svg" width="49%" alt="BlackIce-Sonora"/></a>
+<a href="https://github.com/JeromeX/Piwigo-Export-Tool"><img src="assets/cards/Piwigo-Export-Tool.svg" width="49%" alt="Piwigo-Export-Tool"/></a>
+<a href="https://github.com/JeromeX/Piwigo-Pro-Dashboard-Photo-Gallery-Edition"><img src="assets/cards/Piwigo-Pro-Dashboard-Photo-Gallery-Edition.svg" width="49%" alt="Piwigo-Pro-Dashboard-Photo-Gallery-Edition"/></a>
+<a href="https://github.com/JeromeX/Renpho-Analytics-Dashboard"><img src="assets/cards/Renpho-Analytics-Dashboard.svg" width="49%" alt="Renpho-Analytics-Dashboard"/></a>
+
+</div>
+
+
+---
+
+## Development
+
+Network engineering · Data protection · System administration · Automation
+
+Unabhängige Softwareentwicklung für Windows, Linux und selbst betriebene Dienste.
 
 ---
 
 <div align="center">
-
-![Followers](https://img.shields.io/github/followers/JeromeX?style=for-the-badge&color=ec4899)
-![Stars](https://img.shields.io/github/stars/JeromeX?style=for-the-badge&color=0891b2)
 
 **JEROMEX SOFTWARE DEVELOPMENT**
 
