@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="BlackIce Software"/>
+<img src="assets/banner.svg" width="100%" alt="JeromeX Software Development"/>
 
 ### Independent Software Development · Germany
 
@@ -142,7 +142,7 @@ IT-Sicherheit, Systemverwaltung und selbst betriebenen Anwendungen.
 ![Followers](https://img.shields.io/github/followers/JeromeX?style=for-the-badge&color=ec4899)
 ![Stars](https://img.shields.io/github/stars/JeromeX?style=for-the-badge&color=0891b2)
 
-**BLACKICE SOFTWARE**
+**JEROMEX SOFTWARE DEVELOPMENT**
 
 Copyright © 2026 Malte Speck
 

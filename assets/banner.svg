@@ -14,8 +14,8 @@
   <path d="M800 0V50L850 100H1200" fill="none" stroke="#00c8e8" opacity=".4"/>
   <g font-family="Arial,sans-serif" text-anchor="middle">
     <text x="600" y="65" font-size="17" letter-spacing="9" fill="#ec4899">INDEPENDENT DEVELOPMENT</text>
-    <text x="600" y="150" font-size="76" font-weight="bold" letter-spacing="8" fill="#f8fafc">BLACKICE</text>
-    <text x="600" y="195" font-size="25" letter-spacing="12" fill="#ec4899">SOFTWARE</text>
+    <text x="600" y="150" font-size="76" font-weight="bold" letter-spacing="8" fill="#f8fafc">JEROMEX</text>
+    <text x="600" y="195" font-size="22" letter-spacing="6" fill="#ec4899">SOFTWARE DEVELOPMENT</text>
     <text x="600" y="235" font-size="19" fill="#cbd5e1">Malte Speck / JeromeX</text>
     <text x="600" y="295" font-size="13" letter-spacing="4" fill="#94a3b8">DISCOVER · SECURE · MONITOR · MANAGE</text>
   </g>
