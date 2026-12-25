@@ -4,6 +4,8 @@
 
 ### Independent Software Developer
 
+**CLOSED SOURCE · PROPRIETARY SOFTWARE**
+
 **Malte Speck · Germany**
 
 Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
@@ -135,6 +137,6 @@ Unabhängige Softwareentwicklung für Windows, Linux und selbst betriebene Diens
 
 Copyright © 2026 Malte Speck
 
-Individual project licenses apply.
+All JeromeX proprietary products are closed-source. Individual product license terms and third-party licenses apply.
 
 </div>
