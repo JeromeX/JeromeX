@@ -14,7 +14,34 @@ Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
 
 ---
 
+## Featured Applications
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/BlackIce-NetScope"><img src="https://raw.githubusercontent.com/JeromeX/BlackIce-NetScope/HEAD/logo.png" width="100%" alt="BlackIce-NetScope"/></a><br/><b>BlackIce-NetScope</b><br/>Network discovery & monitoring<br/><a href="https://github.com/JeromeX/BlackIce-NetScope/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/BlackIce-NetScope?color=0891b2" alt="Latest release"/></td>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/BlackIce-Sonora"><img src="https://raw.githubusercontent.com/JeromeX/BlackIce-Sonora/HEAD/screenshots/2026-12-16%2022_51_05-BlackIce%20Sonora%20und%204%20weitere%20Seiten%20-%20Pers%C3%B6nlich%20%E2%80%93%20Microsoft%20Edge.png" width="100%" alt="BlackIce-Sonora"/></a><br/><b>BlackIce-Sonora</b><br/>Self-hosted music streaming<br/><a href="https://github.com/JeromeX/BlackIce-Sonora/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/BlackIce-Sonora?color=0891b2" alt="Latest release"/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/BlackIceCore"><img src="https://raw.githubusercontent.com/JeromeX/BlackIceCore/HEAD/docs/screenshots/drive-overview.png" width="100%" alt="BlackIceCore"/></a><br/><b>BlackIceCore</b><br/>Storage management<br/><a href="https://github.com/JeromeX/BlackIceCore/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/BlackIceCore?color=0891b2" alt="Latest release"/></td>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall"><img src="https://raw.githubusercontent.com/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall/HEAD/docs/assets/screenshots/dashboard-wide.png" width="100%" alt="BLACKICE-deltA-Secure-Windows-Firewall"/></a><br/><b>BLACKICE-deltA-Secure-Windows-Firewall</b><br/>Windows firewall management<br/><a href="https://github.com/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/BLACKICE-deltA-Secure-Windows-Firewall?color=0891b2" alt="Latest release"/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/Ironveil-X"><img src="https://raw.githubusercontent.com/JeromeX/Ironveil-X/HEAD/screenshots/2026-12-01%2019_14_36-IRONVEIL%20X.png" width="100%" alt="Ironveil-X"/></a><br/><b>Ironveil-X</b><br/>Encryption & privacy<br/><a href="https://github.com/JeromeX/Ironveil-X/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/Ironveil-X?color=0891b2" alt="Latest release"/></td>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/DiagramBridge"><img src="https://raw.githubusercontent.com/JeromeX/DiagramBridge/HEAD/docs/screenshots/diagrambridge-main-en.jpg" width="100%" alt="DiagramBridge"/></a><br/><b>DiagramBridge</b><br/>Diagram tools<br/><a href="https://github.com/JeromeX/DiagramBridge/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/DiagramBridge?color=0891b2" alt="Latest release"/></td>
+</tr>
+</table>
+
+## Technology Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=windows,linux,docker,python,js,html,css,bash,powershell,git,github,mysql,sqlite&perline=7" alt="Technology stack"/>
+</div>
+
+---
+
 ## Software Portfolio
+
+[Networking](#network--infrastructure) · [Security](#security--privacy) · [Utilities](#system-utilities) · [Backup](#backup--recovery) · [Media](#media--analytics)
 
 
 ### Network & Infrastructure
@@ -87,6 +114,12 @@ Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
 
 
 ---
+
+## About / Über mich
+
+Independent software development for Windows, Linux and self-hosted environments. Explore the portfolio above for documentation, licensing and downloads.
+
+Unabhängige Softwareentwicklung für Windows, Linux und selbst betriebene Dienste. Dokumentation, Lizenzen und Downloads findest du in den jeweiligen Projekten.
 
 ## Development
 
