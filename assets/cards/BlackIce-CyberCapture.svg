@@ -11,7 +11,7 @@
  <path d="M20 5h8M52 5h8M20 77h8M52 77h8" stroke="#45ff91"/>
 </g>
 <g font-family="Arial,sans-serif">
- <text x="230" y="37" text-anchor="middle" font-size="11" fill="#22d3ee" letter-spacing="1.2">SCREEN CAPTURE &amp; RECORDING</text>
+ <text x="230" y="50" text-anchor="middle" font-size="11" fill="#22d3ee" letter-spacing="1.2">SCREEN CAPTURE &amp; RECORDING</text>
  <text x="230" y="105" text-anchor="middle" font-size="24" font-weight="bold" fill="#f8fafc">BlackIce CyberCapture</text>
  <text x="230" y="132" text-anchor="middle" font-size="13" fill="#cbd5e1">Screenshots · Multi-monitor · MP4 video</text>
  <text x="230" y="151" text-anchor="middle" font-size="13" fill="#cbd5e1">Audio capture · Hotkeys · Windows</text>
