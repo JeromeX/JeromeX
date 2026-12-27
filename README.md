@@ -53,9 +53,9 @@ Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
 </tr>
 <tr>
 <td colspan="2" width="100%" align="center">
- <a href="https://github.com/JeromeX/BlackIce-CyberCapture"><img src="assets/cards/BlackIce-CyberCapture.svg" width="50%" alt="BlackIce CyberCapture"/></a><br/>
+ <a href="https://github.com/JeromeX/BlackIce-CyberCapture"><img src="assets/cards/BlackIce-CyberCapture.svg" width="48.5%" alt="BlackIce CyberCapture"/></a><br/>
  <b>BlackIce CyberCapture</b><br/>
- Windows screenshots, screen recording &amp; audio capture<br/>
+ Windows-Bildschirmfotos, Video- und Audioaufnahme / Windows screenshots, video &amp; audio capture<br/>
  First release pending<br/>
  <img src="https://img.shields.io/badge/First%20release-pending-64748b?style=flat" alt="First release pending"/>
 </td>
