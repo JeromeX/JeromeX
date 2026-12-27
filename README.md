@@ -52,8 +52,13 @@ Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
 <td width="50%" align="center"><a href="https://github.com/JeromeX/DiagramBridge"><img src="assets/cards/DiagramBridge.svg" width="100%" alt="DiagramBridge"/></a><br/><b>DiagramBridge</b><br/>Diagram tools<br/><a href="https://github.com/JeromeX/DiagramBridge/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/badge/Latest-v0.3.20-0891b2?style=flat" alt="Latest release"/></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/JeromeX/BlackIce-CyberCapture"><img src="assets/cards/BlackIce-CyberCapture.svg" width="100%" alt="BlackIce CyberCapture"/></a><br/><b>BlackIce CyberCapture</b><br/>Windows screenshots, screen recording & audio capture<br/>First release pending<br/><img src="https://img.shields.io/badge/First%20release-pending-64748b?style=flat" alt="Latest release"/></td>
-<td width="50%" align="center"></td>
+<td colspan="2" width="100%" align="center">
+ <a href="https://github.com/JeromeX/BlackIce-CyberCapture"><img src="assets/cards/BlackIce-CyberCapture.svg" width="50%" alt="BlackIce CyberCapture"/></a><br/>
+ <b>BlackIce CyberCapture</b><br/>
+ Windows screenshots, screen recording &amp; audio capture<br/>
+ First release pending<br/>
+ <img src="https://img.shields.io/badge/First%20release-pending-64748b?style=flat" alt="First release pending"/>
+</td>
 </tr>
 </table>
 
