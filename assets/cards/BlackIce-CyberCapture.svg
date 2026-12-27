@@ -5,13 +5,13 @@
 </defs>
 <rect x="1" y="1" width="458" height="208" rx="14" fill="url(#bg)" stroke="#22d3ee" stroke-opacity=".65"/>
 <rect x="1" y="22" width="4" height="166" rx="2" fill="url(#accent)"/>
-<g transform="translate(22 28) scale(.78)" fill="none" stroke="#22d3ee" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(24 27) scale(.46)" fill="none" stroke="#22d3ee" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
  <path d="M10 17h12l4-7h24l4 7h12q5 0 5 5v35q0 5-5 5H10q-5 0-5-5V22q0-5 5-5z"/>
  <circle cx="40" cy="39" r="13"/><circle cx="40" cy="39" r="6" stroke="#ff4b9d"/>
  <path d="M20 5h8M52 5h8M20 77h8M52 77h8" stroke="#45ff91"/>
 </g>
 <g font-family="Arial,sans-serif">
- <text x="92" y="36" font-size="11" fill="#22d3ee" letter-spacing="1.2">SCREEN CAPTURE &amp; RECORDING</text>
+ <text x="75" y="37" font-size="11" fill="#22d3ee" letter-spacing="1.2">SCREEN CAPTURE &amp; RECORDING</text>
  <text x="24" y="105" font-size="24" font-weight="bold" fill="#f8fafc">BlackIce CyberCapture</text>
  <text x="24" y="132" font-size="13" fill="#cbd5e1">Screenshots · Multi-monitor · MP4 video</text>
  <text x="24" y="151" font-size="13" fill="#cbd5e1">Audio capture · Hotkeys · Windows</text>
