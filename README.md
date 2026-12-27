@@ -51,6 +51,10 @@ Networking · Cybersecurity · Windows · Linux · Self-Hosted Applications
 <td width="50%" align="center"><a href="https://github.com/JeromeX/Ironveil-X"><img src="assets/cards/Ironveil-X.svg" width="100%" alt="Ironveil-X"/></a><br/><b>Ironveil-X</b><br/>Encryption & privacy<br/><a href="https://github.com/JeromeX/Ironveil-X/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/Ironveil-X?color=0891b2" alt="Latest release"/></td>
 <td width="50%" align="center"><a href="https://github.com/JeromeX/DiagramBridge"><img src="assets/cards/DiagramBridge.svg" width="100%" alt="DiagramBridge"/></a><br/><b>DiagramBridge</b><br/>Diagram tools<br/><a href="https://github.com/JeromeX/DiagramBridge/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/DiagramBridge?color=0891b2" alt="Latest release"/></td>
 </tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/JeromeX/BlackIce-CyberCapture"><img src="assets/cards/BlackIce-CyberCapture.svg" width="100%" alt="BlackIce CyberCapture"/></a><br/><b>BlackIce CyberCapture</b><br/>Windows screenshots, screen recording & audio capture<br/><a href="https://github.com/JeromeX/BlackIce-CyberCapture/releases">Releases &amp; downloads</a><br/><img src="https://img.shields.io/github/v/release/JeromeX/BlackIce-CyberCapture?color=0891b2" alt="Latest release"/></td>
+<td width="50%" align="center"></td>
+</tr>
 </table>
 
 ## Technology Stack
